@@ -1,5 +1,12 @@
 # @backstage/backend-dynamic-feature-service
 
+## 0.9.1-next.0
+
+### Patch Changes
+
+- Updated dependencies
+  - @backstage/plugin-catalog-backend@4.1.1-next.0
+
 ## 0.9.0
 
 ### Minor Changes

@@ -1,5 +1,13 @@
 # example-backend
 
+## 0.0.58-next.0
+
+### Patch Changes
+
+- Updated dependencies
+  - @backstage/plugin-catalog-backend@4.1.1-next.0
+  - @backstage/plugin-catalog-backend-module-logs@0.1.30-next.0
+
 ## 0.0.57
 
 ### Patch Changes

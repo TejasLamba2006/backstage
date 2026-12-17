@@ -1,5 +1,12 @@
 # @backstage/plugin-catalog-backend-module-github
 
+## 0.14.5-next.0
+
+### Patch Changes
+
+- 97ba2b2: Updated the `@octokit/auth-callback` dependency to `^6.0.0`.
+- ce010ad: The scheduled refreshes of the GitHub entity providers now stop when the scheduler aborts the task, for example when it times out or the backend shuts down. An aborted refresh no longer applies a partial result to the catalog.
+
 ## 0.14.4
 
 ### Patch Changes

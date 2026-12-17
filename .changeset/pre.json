@@ -249,5 +249,20 @@
     "@backstage/plugin-user-settings-backend": "0.4.10",
     "@backstage/plugin-user-settings-common": "0.1.1"
   },
-  "changesets": []
+  "changesets": [
+    "app-visualizer-translatable-page-titles",
+    "catalog-dependency-of-components-card",
+    "catalog-graph-card-fill-height",
+    "catalog-literal-search",
+    "catalog-unprocessed-entities-translatable-page-titles",
+    "create-app-1797507871",
+    "devtools-translatable-page-titles",
+    "github-auth-callback-v6",
+    "renovate-382d4e2",
+    "scaffolder-react-stepper-omit-extra-data",
+    "scheduler-abort-signal-github",
+    "translatable-page-titles",
+    "ui-card-bottom-fade",
+    "ui-table-first-last-pages"
+  ]
 }
